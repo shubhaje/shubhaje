@@ -1,100 +1,97 @@
 <h1 align="center">Hi 👋, I'm Shubhangi Ajegaonkar</h1>
 
 <h3 align="center">
-AI / GenAI Engineer | Agentic AI | RAG | LangGraph | Python | AI Testing
+AI / GenAI Engineer | Agentic AI | RAG | LangGraph | Python | AI-Enabled Testing
 </h3>
 
 <p align="center">
 15+ years of experience in Python, test automation, enterprise systems and financial services.
-Currently focused on building AI agents, agentic workflows, RAG applications and AI-powered testing solutions.
+Currently building agentic workflows, production-oriented RAG applications and AI-assisted testing solutions.
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🤖 Building **AI Agents and Agentic Workflows** using LangGraph
-- 🧠 Working with **RAG, embeddings, vector search and vector databases**
-- 🔍 Exploring **LLM evaluation** using Ragas and DeepEval
-- 🧪 Building **AI-powered test automation and test diagnostics**
-- 🐍 Strong background in **Python software engineering**
-- 🎭 Experienced with **Playwright, Robot Framework and Selenium**
-- 🔌 Experience with **API and database automation**
-- ⚙️ CI/CD experience with **Jenkins, GitHub Actions and Azure DevOps**
-- 💳 Financial-services and payments domain experience including **ISO 20022 / SWIFT**
-- 🔧 Exploring **MCP for AI-assisted testing and automation**
+- 🤖 Building **AI agents and agentic workflows** with LangGraph and FastAPI
+- 🧠 Developing **RAG applications** with LangChain, embeddings, ChromaDB and cloud or local LLMs
+- 🔍 Measuring RAG quality with **RAGAS** and automated pytest-based evaluation
+- 🧪 Building **AI-assisted testing systems** for browser automation, test generation and diagnostics
+- 🐍 Strong Python engineering background across application, automation and data workflows
+- 🎭 Experienced with **Playwright, Vibium, Robot Framework and Selenium**
+- 🔌 Experience with API, database and end-to-end test automation
+- ⚙️ CI/CD experience with GitHub Actions and Jenkins
+- 💳 Financial-services and payments expertise, including ISO 20022 / SWIFT messages
+- 🔧 Exploring MCP-based integrations for AI-assisted testing and automation
 
 ---
 
 ## 🤖 AI / GenAI Projects
 
-### ISO 20022 Test Generation Agent
+### [PayTestAgent: ISO 20022 Test Generation](https://github.com/shubhaje/paytest-agent)
 
-Built an agentic workflow using:
+An AI agent that generates test cases for ISO 20022 payment messages.
 
-`Python` `LangGraph` `Anthropic API`
-
-The workflow generates test cases for ISO 20022 payment messages.
+`Python` `LangGraph` `Gemini API` `FastAPI` `Docker`
 
 ---
 
-### RAG-based Document Search
+### [Enterprise Document Intelligence](https://github.com/shubhaje/EDIS)
 
-Built a document-search chatbot using:
+An enterprise document intelligence application for conversational search, document analysis, comparison, citations and saved reports.
 
-`Python` `Ollama` `Google APIs` `Embeddings` `Vector Database` `RAG`
+`Python` `FastAPI` `LangChain` `RAG` `Embeddings` `ChromaDB` `Streamlit` `Docker`
 
 ---
 
-### AI Test Failure Diagnostician
+### [Production RAG Pipeline](https://github.com/shubhaje/genai-rag-pipeline)
 
-Built an AI-assisted test-failure diagnosis system using:
+A tested RAG system with reproducible quality metrics, retrieval optimization and adversarial test coverage.
 
-`Playwright` `Robot Framework` `Selenium` `Claude API`
+`Python` `LangChain` `Ollama` `Groq` `HuggingFace` `ChromaDB` `RAGAS` `pytest`
 
-The system:
+---
 
-- Uses real test execution results for pass/fail
-- Classifies failures into six categories
-- Collects supporting evidence
-- Uses an LLM for root-cause diagnosis
-- Includes a human approval gate before fixes are applied
+### [Knowledge Intelligence System](https://github.com/shubhaje/knowledge-intelligence-system)
+
+A multi-user document question-answering system with conversational memory, source citations and optional Amazon S3 storage.
+
+`Python` `Flask` `Groq` `Sentence Transformers` `ChromaDB` `RAG` `S3`
 
 ---
 
 ## 🧪 Test Automation
 
-- Python
-- Playwright
+- Python and pytest
+- Playwright and Vibium
 - Robot Framework
 - Selenium
-- pytest
-- API Automation
-- Database Automation
-- E2E Testing
-- Integration Testing
-- CI/CD
+- API and database automation
+- End-to-end and integration testing
+- MCP-based AI test integrations
+- GitHub Actions and Jenkins
 
 ---
 
 ## 🧠 AI / GenAI Tech Stack
 
-- LangGraph
-- LangChain
-- AI Agents
-- Agentic Workflows
+- LangGraph and LangChain
+- AI agents and agentic workflows
+- FastAPI and Flask
 - RAG
 - Embeddings
 - Vector Search
-- Vector Databases
+- ChromaDB
 - Prompt Engineering
 - LLM Evaluation
-- Ragas
-- DeepEval
-- Anthropic API
+- RAGAS
+- Gemini, Groq and Ollama
+- HuggingFace Sentence Transformers
 - Google AI APIs
+- OpenAI-compatible APIs
 - Ollama
 - MCP
+- Docker
 
 ---
 
@@ -114,22 +111,19 @@ Also experienced with:
 
 ## 📌 Featured Repositories
 
-I'm building and documenting projects around:
-
-- 🤖 Agentic AI
-- 📚 RAG applications
-- 🧪 AI-powered testing
-- 🎭 Playwright automation
-- 🤝 Robot Framework + AI
-- 🔍 LLM evaluation
-- 🔧 MCP + AI testing
-- 💳 ISO 20022 AI use cases
+- [PayTestAgent](https://github.com/shubhaje/paytest-agent) — Agentic ISO 20022 test generation
+- [Enterprise Document Intelligence](https://github.com/shubhaje/EDIS) — Enterprise RAG, document analysis and comparison
+- [Knowledge Intelligence System](https://github.com/shubhaje/knowledge-intelligence-system) — Groq and ChromaDB document search
+- [Production RAG Pipeline](https://github.com/shubhaje/genai-rag-pipeline) — RAG quality optimization and automated evaluation
+- [Vibium MCP](https://github.com/shubhaje/Vibium-mcp) — Modular AI agents for browser testing
+- [Vibium Hands-on](https://github.com/shubhaje/vibium-Handson) — Vibium browser automation with pytest
+- [Playwright POC](https://github.com/shubhaje/playwright_POC) — Browser automation proof of concept
+- [LangGraph Basics](https://github.com/shubhaje/langGraph_Basic) — LangGraph workflow experiments
 
 ---
 
 ## 📫 Connect With Me
 
-- 💼 [LinkedIn](YOUR_LINKEDIN_URL)
 - 📧 shubhangi.ajegaonkar@gmail.com
 
 ---
